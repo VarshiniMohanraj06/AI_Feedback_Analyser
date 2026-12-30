@@ -1,0 +1,96 @@
+text,sentiment,topics
+"The food was delicious and fresh",Positive,Quality
+"The staff were rude and ignored us",Negative,Staff
+"The price was too high for the portion",Negative,Price
+"Delivery arrived on time",Positive,Delivery
+"The restaurant was clean and tidy",Positive,Cleanliness
+"The food was cold when delivered",Negative,Quality
+"Service was average today",Neutral,Staff
+"The product was worth the money",Positive,Price
+"Delivery took longer than expected",Negative,Delivery
+"Nothing special about the experience",Neutral,Other
+
+text,sentiment,topics
+"The food was delicious and fresh",Positive,Quality
+"The staff were rude and ignored us",Negative,Staff
+"The price was too high for the portion",Negative,Price
+"Delivery arrived on time",Positive,Delivery
+"The restaurant was clean and tidy",Positive,Cleanliness
+"The food was cold when delivered",Negative,Quality
+"Service was average today",Neutral,Staff
+"The product was worth the money",Positive,Price
+"Delivery took longer than expected",Negative,Delivery
+"Nothing special about the experience",Neutral,Other
+"The food tasted amazing and fresh",Positive,Quality
+"The meal was delicious and well prepared",Positive,Quality
+"The product quality was excellent",Positive,Quality
+"The food was stale and tasteless",Negative,Quality
+"The meal was poorly cooked",Negative,Quality
+"The product broke after one day",Negative,Quality
+"The food was okay, nothing impressive",Neutral,Quality
+"The product works as expected",Neutral,Quality
+"The staff were polite and helpful",Positive,Staff
+"The employees treated us kindly",Positive,Staff
+"The waiter was friendly and attentive",Positive,Staff
+"The staff were careless and unfriendly",Negative,Staff
+"The cashier was rude during payment",Negative,Staff
+"The employees did not respond to questions",Negative,Staff
+"The staff provided average service",Neutral,Staff
+"The employees were neither helpful nor rude",Neutral,Staff
+"The product was affordable and good",Positive,Price
+"The price was reasonable for the quality",Positive,Price
+"The discount made it a great deal",Positive,Price
+"The product was overpriced",Negative,Price
+"The bill was much higher than expected",Negative,Price
+"The service was not worth the money",Negative,Price
+"The price was fair",Neutral,Price
+"The cost was average compared to others",Neutral,Price
+"The package arrived earlier than expected",Positive,Delivery
+"The delivery was quick and smooth",Positive,Delivery
+"The parcel arrived safely and on time",Positive,Delivery
+"The delivery was delayed by two days",Negative,Delivery
+"The package arrived damaged",Negative,Delivery
+"The order was delivered to the wrong address",Negative,Delivery
+"The delivery time was acceptable",Neutral,Delivery
+"The parcel arrived without any issues",Neutral,Delivery
+"The dining area was spotless",Positive,Cleanliness
+"The tables and floors were clean",Positive,Cleanliness
+"The kitchen looked hygienic",Positive,Cleanliness
+"The restaurant was dirty and messy",Negative,Cleanliness
+"The tables were sticky and unclean",Negative,Cleanliness
+"The restroom was poorly maintained",Negative,Cleanliness
+"The place was reasonably clean",Neutral,Cleanliness
+"The surroundings were average",Neutral,Cleanliness
+"I loved the overall experience",Positive,Other
+"Everything went smoothly",Positive,Other
+"I would recommend this place",Positive,Other
+"I am very satisfied with the service",Positive,Other
+"My experience was disappointing",Negative,Other
+"I will not visit this place again",Negative,Other
+"The experience was frustrating",Negative,Other
+"I was unhappy with the overall service",Negative,Other
+"The experience was neither good nor bad",Neutral,Other
+"It was an ordinary visit",Neutral,Other
+"I have no strong opinion about this place",Neutral,Other
+"The experience was acceptable",Neutral,Other
+"The coffee was rich and flavorful",Positive,Quality
+"The drink tasted diluted",Negative,Quality
+"The packaging was attractive and secure",Positive,Quality
+"The packaging was torn and damaged",Negative,Quality
+"The staff explained everything clearly",Positive,Staff
+"The staff seemed uninterested",Negative,Staff
+"The support team solved my problem",Positive,Staff
+"The support team did not help me",Negative,Staff
+"The price matched the product quality",Positive,Price
+"The charges were unreasonable",Negative,Price
+"The offer was okay but not impressive",Neutral,Price
+"The delivery person was courteous",Positive,Delivery
+"The courier left the package outside",Negative,Delivery
+"The order arrived at the expected time",Neutral,Delivery
+"The dining space smelled fresh",Positive,Cleanliness
+"The floor was dusty",Negative,Cleanliness
+"The place looked average in terms of hygiene",Neutral,Cleanliness
+"The service was excellent from start to finish",Positive,Other
+"I had a pleasant experience today",Positive,Other
+"The experience was below expectations",Negative,Other
+"Overall it was a normal experience",Neutral,Other
