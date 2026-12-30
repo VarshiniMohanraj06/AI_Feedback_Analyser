@@ -9,7 +9,6 @@ text,sentiment,topics
 "The product was worth the money",Positive,Price
 "Delivery took longer than expected",Negative,Delivery
 "Nothing special about the experience",Neutral,Other
-
 text,sentiment,topics
 "The food was delicious and fresh",Positive,Quality
 "The staff were rude and ignored us",Negative,Staff
@@ -94,3 +93,9 @@ text,sentiment,topics
 "I had a pleasant experience today",Positive,Other
 "The experience was below expectations",Negative,Other
 "Overall it was a normal experience",Neutral,Other
+"The delivery was fast and the package arrived safely",Positive,"Delivery"
+"The staff ignored my questions and behaved rudely",Negative,"Staff"
+"The shop was clean and the products were arranged neatly",Positive,"Cleanliness"
+"The price was high but the product quality was average",Negative,"Price,Quality"
+"The service was okay and nothing special",Neutral,"Staff"
+"The food was cold and delivery took too long",Negative,"Quality,Delivery"

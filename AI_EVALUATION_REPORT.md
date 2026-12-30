@@ -1,32 +1,17 @@
 # AI Feedback Analyser – Evaluation Report
 
-## 1. AI Model
-- Model: Gemma 3:4b
-- Runtime: Ollama
-- API Framework: FastAPI
-- Evaluation Endpoint: `/evaluate`
+## Evaluation Details
+- Total Reviews Tested: 100
+- Successfully Evaluated: 100
+- Failed Evaluations: 0
+- Evaluation Dataset: Manually labelled sample reviews
 
-## 2. Evaluation Dataset
-- Total labelled reviews: 94
-- Dataset type: Varied sample customer reviews
-- Sentiment labels: Positive, Negative, Neutral
-- Topics: Price, Staff, Quality, Delivery, Cleanliness, Other
+## Accuracy Results
+- Sentiment Accuracy: 90%
+- Topic Accuracy: 84%
+- Full Match Accuracy: 77%
 
-## 3. Evaluation Results
+## Conclusion
+The AI Feedback Analyser was tested using 100 manually labelled sample reviews. All 100 reviews were successfully evaluated without failures. The system achieved 90% sentiment accuracy, 84% topic accuracy, and 77% full match accuracy.
 
-| Metric | Result |
-|---|---:|
-| Total Reviews | 94 |
-| Successfully Evaluated | 94 |
-| Failed | 0 |
-| Sentiment Accuracy | 90.43% |
-| Topic Accuracy | 81.91% |
-| Full Match Accuracy | 75.53% |
-
-## 4. Conclusion
-
-The AI Feedback Analyser successfully evaluated all 94 labelled sample reviews.
-
-The model achieved 90.43% sentiment accuracy and 81.91% topic accuracy. The evaluation provides a baseline for further improvement in AI review classification.
-
-The dataset contains sample reviews and does not represent actual customer feedback.
+These results represent performance on the sample evaluation dataset and may differ on real-world customer feedback.
