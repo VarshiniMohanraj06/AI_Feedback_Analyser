@@ -45,6 +45,19 @@ class BatchInput(BaseModel):
     reviews: List[ReviewInput]
 
 
+class SavedReviewInput(BaseModel):
+    text: str
+    sentiment: str
+    topics: List[str]
+    date: Optional[str] = None
+    rating: Optional[float] = None
+    source: Optional[str] = "Manual"
+
+
+class SavedReviewsInput(BaseModel):
+    reviews: List[SavedReviewInput]
+
+
 class ManualLabel(BaseModel):
     text: str
     sentiment: str
@@ -53,6 +66,7 @@ class ManualLabel(BaseModel):
 
 class EvaluationInput(BaseModel):
     reviews: List[ManualLabel]
+
 
 
 def clean_text(text):
@@ -699,7 +713,35 @@ def summary(data: BatchInput):
         "date": datetime.now().isoformat(),
         "statistics": statistics
     }
+@app.post("/summary-saved")
+def summary_saved(data: SavedReviewsInput):
 
+    results = []
+
+    for review in data.reviews:
+        results.append({
+            "text": review.text,
+            "sentiment": review.sentiment,
+            "topics": review.topics,
+            "date": review.date or datetime.now().isoformat(),
+            "rating": review.rating,
+            "source": review.source
+        })
+
+    statistics = calculate_dashboard(results)
+
+    generated = generate_summary(
+        statistics,
+        results
+    )
+
+    return {
+        "period": "All saved reviews",
+        "summary": generated["summary"],
+        "suggestions": generated["suggestions"],
+        "date": datetime.now().isoformat(),
+        "statistics": statistics
+    }
 @app.post("/evaluate")
 def evaluate(data: EvaluationInput):
 
